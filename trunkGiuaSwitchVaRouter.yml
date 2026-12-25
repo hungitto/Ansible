@@ -1,6 +1,6 @@
 ---
 - name: Cau hinh tren Switch
-  hosts: Switch
+  hosts: all
   gather_facts: no
 
   tasks:
@@ -29,7 +29,7 @@
 #        match: strict
 
 - name: Cau hinh tren router
-  hosts: Router
+  hosts: all
   gather_facts: no
 
   tasks:
